@@ -1,0 +1,6 @@
+.DS_Store
+__pycache__/
+build/
+dist/
+*.app/Contents/MacOS/
+*.app/Contents/_CodeSignature/

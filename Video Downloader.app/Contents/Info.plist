@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleExecutable</key>
+	<string>Downloader</string>
+	<key>CFBundleIconFile</key>
+	<string>Downloader.icns</string>
+	<key>CFBundleIdentifier</key>
+	<string>local.video-downloader</string>
+	<key>CFBundleName</key>
+	<string>Video Downloader</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleVersion</key>
+	<string>1</string>
+	<key>LSMinimumSystemVersion</key>
+	<string>13.0</string>
+	<key>NSAppleEventsUsageDescription</key>
+	<string>Video Downloader asks Finder to copy or move the items you select to your chosen folder.</string>
+</dict>
+</plist>

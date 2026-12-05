@@ -2,7 +2,7 @@
 
 A native Mac app for downloading videos with yt-dlp. Paste a video or playlist link, choose a quality for each video, and manage the downloaded files alongside the queue.
 
-![Mac app showing download progress for one video, a completed queue entry, and the downloads folder](main.png)
+![Mac app showing download progress for one video, a completed queue entry, and the downloads folder](docs/main.png)
 
 *The Mac interface with sample queue entries and files.*
 
